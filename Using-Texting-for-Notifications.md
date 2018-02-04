@@ -1,0 +1,1 @@
+In order to enable this on the server (prob/dev) you will need to make sure that in the settings.py file the Twilio account info is changed correctly
